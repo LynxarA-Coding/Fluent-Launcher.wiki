@@ -10,7 +10,7 @@
 # How to Install a Skin? App Layout
 ***
 * You can download an archive from the official website and unpack it following the steps in Discord.
-* Or you can use this app
+* Or you can use this app <br>
 Open an App <br>
 ![image](https://i.imgur.com/KTmt53M.png) <br>
 You will see these controls: <br>
