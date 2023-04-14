@@ -1,7 +1,7 @@
 You can translate by making a fork of the project and translating it (its not the easiest process, so here is an alternative) <br>
 Or you can send me a message in Discord with this template (before-after): <br>
 **Discord:** terpy#4664 <br><br>
-**Please make sure your translation fits the context of the text in the app and does not take much more space (by the amount of characters) than an original message! Also, leave the \n and \" symbols in the text. \n - going next line, \" - a double quotes symbol**
+**Please make sure your translation fits the context of the text in the app and does not take much more space (by the amount of characters) than an original message! Also, leave the `\n` and `\"` symbols in the text. `\n` - going next line, `\"` - a double quotes symbol**
 
 **MAIN (buttons and controls):** <br>
 "This program is not an official "Fluent for Steam" Launcher. Be advised, it may have critical bugs" - "" <br>
