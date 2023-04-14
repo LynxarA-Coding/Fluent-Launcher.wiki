@@ -1,7 +1,7 @@
 You can translate by making a fork of the project and translating it (its not the easiest process, so here is an alternative) <br>
 Or you can send me a message in Discord with this template (before-after): <br>
 **Discord:** terpy#4664 <br><br>
-**Please make sure your translation fits the context of the text in the app and does not take much more space (by the amount of characters) than an original message! Also, leave the `\n` and `\"` symbols in the text. `\n` - going next line, `\"` - a double quotes symbol**
+**Please make sure your translation fits the context of the text in the app and does not take much more space (by the amount of characters) than an original message!**
 
 **MAIN (buttons and controls):** <br>
 "This program is not an official "Fluent for Steam" Launcher. Be advised, it may have critical bugs" - "" <br>
@@ -45,10 +45,10 @@ Or you can send me a message in Discord with this template (before-after): <br>
 "Fluent for Steam was installed successfully!" - "" <br>
 "Fluent For Steam has been uninstalled successfully! Since you have SFP, dark friends and library were uninstalled too (check the uninstall disclaimer)" - "" <br>
 "Fluent For Steam has been uninstalled successfully!" - "" <br>
-"Uninstall Fluent for Steam will remove the skin from your Steam folder, and will not delete any of your Steam files. However, your SFP patch (if done) will be corrupt if you checked the \"I've already Patched SFP\". If you want to use it - patch again after uninstalling the skin." - "" <br>
+"Uninstall Fluent for Steam will remove the skin from your Steam folder, and will not delete any of your Steam files. However, your SFP patch (if done) will be corrupt if you checked the "I've already Patched SFP". If you want to use it - patch again after uninstalling the skin." - "" <br>
 "Uninstall Disclaimer" - "" <br>
 "You need to patch Steam to use this feature. Do you want to patch Steam now? (This action will start SFP app)" - "" <br>
 "Patch Steam" - "" <br>
-"1. When app is loaded, click \"Patch\"\n2. Wait for the patch to end\n3. Close Steam if it was opened\n\nClick \"OK\" in this prompt to launch SFP" - "" <br>
+"1. When app is loaded, click "Patch" 2. Wait for the patch to end\n3. Close Steam if it was opened. Click "OK" in this prompt to launch SFP" - "" <br>
 "SFP Patch Guide" - "" <br>
 "SFP is already launched. Please patch Steam or close SFP and try again." - "" <br>
