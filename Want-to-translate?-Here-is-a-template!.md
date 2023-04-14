@@ -5,7 +5,7 @@ Or you can send me a message in Discord with this template (before-after):
 
 **MAIN (buttons and controls):** <br>
 "This program is not an official "Fluent for Steam" Launcher. Be advised, it may have critical bugs" - "" <br>
-"Made by" - "" <br>```
+"Made by" - "" <br>
 "This project is made by" - "" <br>
 "Fluent for Steam designed by" - "" <br>
 "SELECT" - "" <br>
